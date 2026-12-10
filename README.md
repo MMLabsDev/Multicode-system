@@ -83,7 +83,7 @@ pip install -e .
 ### 5. Run MultiCode
 
 ```bash
-python main.py
+multicode
 ```
 
 Y eso es todo
