@@ -88,6 +88,8 @@ python main.py
 
 Y eso es todo
 
+¡Ahora puedes usarlo solo escribiendo `multicode` en la terminal!
+
 Bienvenido a Multicode
 
 ---
