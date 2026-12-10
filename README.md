@@ -113,7 +113,7 @@ MultiCode nació como un proyecto de aprendizaje. Con el tiempo se convirtió en
 - [ ] Más formatos de codificación
 - [ ] Chatbot más avanzado `(Intentaré crear mi propio modelo de IA)`
 - [ ] Mejor experiencia en la CLI
-- [ ] Más pruebas automatizadas
+- [x] Más pruebas automatizadas
 - [ ] Mejor documentación
 
 ---
