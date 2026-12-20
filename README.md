@@ -1,5 +1,5 @@
 
-# MultiCode
+# MultiCode | 🎄Christmas Edition⛄
 
 **MultiCode** es una herramienta de línea de comandos en Python para codificar y decodificar texto en distintos formatos: **ASCII, binario, hexadecimal, Unicode y Base64**.
 
@@ -7,6 +7,7 @@ Empezó como un experimento para entender cómo funciona la codificación y term
 
 > 🚧 **Estado:** en desarrollo activo
 
+> 🎁 **Novedades:** Nueva apariencia navideña sin librerías externas✨
 ---
 
 ## ⚡ Características
@@ -25,7 +26,8 @@ Empezó como un experimento para entender cómo funciona la codificación y term
 
 ## 👀 Vista previa
 
-<img width="525" height="427" alt="Vista previa de MultiCode" src="https://github.com/user-attachments/assets/55914aca-7162-4f58-90bb-a0daca0b1f31" />
+<img width="947" height="479" alt="image" src="https://github.com/user-attachments/assets/d68c1250-a8fd-4a3a-9e75-adbd6b3ba825" />
+
 
 ---
 
