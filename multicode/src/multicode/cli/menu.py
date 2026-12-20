@@ -15,7 +15,16 @@ LOGO = fr""" {AMARILLO}  *                 *                                *   
     {AMARILLO}*                       {ROJO}MERRY CHRISTMAS!{AMARILLO}                *        *
 {AZUL}──────────────────────────────────────────────────────{CELESTE}
 """
-
+OPCIONES_PRINCIPALES = [
+    (" [1]", "ASCII"),
+    (" [2]", "Binario"),
+    (" [3]", "Base64"),
+    (" [4]", "Hexadecimal"),
+    (" [5]", "Unicode"),
+    (" [6]", "Detector de código (Beta)"),
+    (" [7]", "Chatbot"),
+    (" [8]", "Cerrar Programa")
+]
 
 def menu() -> str:
     """Muestra el logo y la tabla de opciones, y devuelve la selección del usuario."""
