@@ -120,9 +120,11 @@ MultiCode nació como un proyecto de aprendizaje. Con el tiempo se convirtió en
 
 ---
 
-## ☕ Hecho por MMLabs
+## ☕ Hecho por MMLabs y 🌟Contribuidores.
 
-MultiCode forma parte de **MMLabs**, mi espacio personal para crear proyectos en Python y experimentar con el desarrollo de software.
+Gracias a cada uno por contribuir y ayudar a Multicode-System para mejorar cada día!
+
+Link👉 [Contributors page](CONTRIBUTORS.md).
 
 ---
 
