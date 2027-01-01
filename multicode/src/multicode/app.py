@@ -9,7 +9,7 @@ módulo es ese punto de unión.
 from multicode.cli.menu import menu
 from multicode.cli.tables import crear_tabla
 from multicode.core.chatbot import responder
-from multicode.core.detector import detectar
+from multicode.core.detector import detectar_formatos
 from multicode.core.translator import DecodeError, EncodeError, decode, encode
 
 try:
@@ -84,7 +84,11 @@ def _menu_detector() -> None:
         texto = input("Ingrese el código: ")
         if texto.strip().lower() == "salir":
             break
-        print("Formato detectado:", detectar(texto))
+        formatos = detectar_formatos(texto)
+        if len(formatos) == 1:
+            print("Formato detectado:", formatos[0])
+        else:
+            print("Formatos posibles:", ", ".join(formatos))
         print("El detector puede cometer errores.")
 
 
