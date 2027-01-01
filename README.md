@@ -124,7 +124,7 @@ MultiCode nació como un proyecto de aprendizaje. Con el tiempo se convirtió en
 
 Gracias a cada uno por contribuir y ayudar a Multicode-System para mejorar cada día!
 
-Link👉 [Contributors page](CONTRIBUTORS.md).
+Link👉 [Contributors page](multicode/CONTRIBUTORS.md).
 
 ---
 
